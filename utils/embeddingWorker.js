@@ -13,7 +13,7 @@ self.onmessage = async (e) => {
     try {
         switch (type) {
             case 'init': {
-                const module = await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3');
+                const module = await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1'); // [pin] exact version (basket-2 audit 2026-05-26)
                 pipeline = module.pipeline;
                 module.env.allowLocalModels = false;
 
